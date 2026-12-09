@@ -7,6 +7,7 @@ A collection of reusable agent skills. Each skill lives in its own folder under 
 | Skill | What it's for |
 |---|---|
 | [design-color-check](skills/design-color-check/SKILL.md) | Choosing, building, or reviewing a color palette for a UI, website, dashboard, or brand design. Distilled from Isaac (@isaacdsign), [Color for Designers](https://x.com/isaacdsign/status/2130374365435060500). |
+| [weekly-report-xlsx](skills/weekly-report-xlsx/SKILL.md) | Preparing and validating a weekly work report in an existing Excel template, with approval before delivery. |
 
 ## Adding a skill
 
