@@ -8,6 +8,7 @@ A collection of reusable agent skills. Each skill lives in its own folder under 
 |---|---|
 | [design-color-check](skills/design-color-check/SKILL.md) | Choosing, building, or reviewing a color palette for a UI, website, dashboard, or brand design. Distilled from Isaac (@isaacdsign), [Color for Designers](https://x.com/isaacdsign/status/2130374365435060500). |
 | [weekly-report-xlsx](skills/weekly-report-xlsx/SKILL.md) | Preparing and validating a weekly work report in an existing Excel template, with approval before delivery. |
+| [design-vibe-coded-website](skills/design-vibe-coded-website/SKILL.md) | Building or reviewing a product landing page or official website with AI, in four stages: one reference, layout skeleton, imagery and restrained motion, human-sounding copy. Distilled from 🍙饭团儿 (@NiallxYoung), [如何用 AI 真正 Vibe Coding 出一个美观的官网？](https://x.com/NiallxYoung/status/2126904588364333381). |
 
 ## Adding a skill
 
