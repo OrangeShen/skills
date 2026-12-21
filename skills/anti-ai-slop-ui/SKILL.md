@@ -21,6 +21,8 @@ Use it two ways: while building, so the defaults below never ship, or as a revie
 - **Template test.** Swap the product name for a competitor's. If the headline, layout, and visual still fit, rewrite the copy with a noun only this product has, and push the direction harder in the visual and one signature detail.
 - **Don't swap one trend for another.** Replacing gradients with glass, grain, noise, neon, or a bento grid is not a fix.
 - **Keep what works.** Don't change a good screen just to make it different. On light slop, fix only what the audit found and take direction from the existing brand.
+- **Essential first, silent defaults.** Keep the primary workflow on the first screen. Infer timezone, language, and appearance, apply them silently, and tuck them into settings. Reveal low-frequency advanced controls only on demand.
+- **Conventions and vocabulary.** Follow familiar habits: `⌘K` opens search, `Esc` closes overlays, clicking the logo returns home. Keep internal terms consistent: `Delete` for permanent destruction, `Remove` for unlinking.
 
 Before building, write a short direction from the product itself, never from what is trending:
 - **Product:** what it does and for whom, in one plain sentence.
@@ -37,7 +39,9 @@ Before building, write a short direction from the product itself, never from wha
 - **Sentence case labels.** Avoid uppercase labels, table heads, tags, or nav links with wide tracking. Use the body face, one step smaller, sentence case, untracked. Capitals are fine for a wordmark or a theme whose display voice is uppercase.
 - **One style per heading.** Avoid one italic word inside a roman heading, and one word set apart by color, bold, or a highlight band. Emphasize with a line break or a second line at another size.
 - **Tracking.** No negative letter spacing on small text; tight tracking only on large display text (about -0.02 to -0.04em), never so tight that letters touch.
-- **Measure and size.** Body 16px or more on reading pages (dense tools may go to 14px), line height about 1.5–1.65, measure 45–75ch. Don't fake refinement with 9–12px low-contrast captions.
+- **Measure and size.** Body 16px or more on reading pages (dense tools may go to 14px), line height about 1.5–1.65, measure 45–75ch. Keep every text size at 12px or more, and mobile form inputs at 16px or more so the browser does not auto-zoom. Don't fake refinement with tiny low-contrast captions.
+- **Muted text.** Never create secondary or muted text by lowering opacity. Use real contrast-checked neutral color tokens in both light and dark modes.
+- **Touch targets.** Keep interactive targets at least 44px.
 - **Wrapping.** `text-wrap: balance` on headings, `pretty` on paragraphs. No heading ending on a stub word and no paragraph ending on one word. Put manual `<br>` only between phrases and check it at 375px.
 - **Numbers.** `tabular-nums` on figures that change or compare, and one number format across the screen (`$48,210` next to `$124,860.40` is a tell).
 - **Mono is not a costume.** Use monospace for code, figures, and measurements, not for labels and meta to look "technical".
@@ -48,8 +52,9 @@ Before building, write a short direction from the product itself, never from wha
 - **Tinted neutrals.** Avoid pure `#000`/`#fff` surfaces and zero-chroma greys on a page with an anchor hue. Tint neutrals slightly toward the product's world.
 - **No stock swatches.** Tailwind's indigo-500, violet-600, slate-900, and similar defaults used as the palette are a tell. Mix colors for this product.
 - **Three text roles.** Primary, secondary, and muted from one ramp, not ten near-identical tints.
-- **One accent, used rarely.** It marks the primary action, selection, or the one number that matters. Keep it under about 5% of a viewport unless a bold color posture is declared on purpose.
+- **One accent, used rarely.** It marks the primary action, selection, or the one number that matters. As a practical budget, keep about 90% of the viewport a neutral surface, 9% monochrome ink, and at most 1% accent, unless a bold color posture is declared on purpose.
 - **Banned effects.** Purple-to-blue, purple-to-pink, or cyan-on-dark gradients anywhere, including text; gradient text; colored glows and zero-offset colored shadows; radial color washes and blurred blobs behind content; neon borders; glass cards with a colored shadow. A gradient is acceptable only as a small tone shift within one neutral.
+- **Solid surfaces.** Keep ordinary cards, panels, bars, and dialogs opaque. Reserve light frosted glass (`backdrop-filter`) for small controls overlaid on photos or video.
 - **The other generated look.** Cream paper plus a high-contrast serif display plus a terracotta accent is also a machine default when nobody asked for it. Move one axis.
 - **Apps stay neutral.** In dashboards and tools, backgrounds and surfaces stay grey; the world shows in the accent, charts, and moments.
 - **Contrast.** Body text at least 4.5:1, large text, icons, focus rings, and field edges at least 3:1. No grey secondary text on a colored surface; tint it from that hue.
@@ -76,7 +81,7 @@ Before building, write a short direction from the product itself, never from wha
 - **No side stripes.** A colored bar down one side of a rounded box, in any color or state, is a tell. Use a full border, a tint, or a leading icon or label.
 - **Radii by level.** Inner radius = outer radius − padding. Controls about 8–10, cards 12–16, panels 14–20. Not everything is a pill.
 - **Quiet meta.** Counts, plans, shortcuts, and status become quiet text (often muted) or small keycaps, not glowing pills. Drop `PRO`, `New ✨`, `Beta 🚀` badges unless the product needs them.
-- **No template punctuation.** Avoid meta strings joined by middle dots (`A · B · C`), arrows glued to link text (`Learn more →`), and decorative status dots before labels. Use line breaks, columns, or hairlines.
+- **No template punctuation.** Avoid meta strings joined by middle dots (`A · B · C`), arrows glued to link text (`Learn more →`), and decorative, pulsing, or flashing status dots before labels. Use line breaks, columns, or hairlines.
 - **No decoration text.** Rotated vertical labels, scroll cues, version badges, weather or locale strips, and `01 / 02 / 03` section numbers go unless they carry a fact or a real sequence.
 - **No eyebrows.** Delete the small label above a heading if removing it loses only a name for what comes next. Let the heading announce itself, or open with a real fact.
 - **Navigation is quiet.** Logo, the real links, one button; "Log in" is a text link, not a second button. One primary button style per page, never two filled buttons side by side.
@@ -96,6 +101,9 @@ Before building, write a short direction from the product itself, never from wha
 - **Reduced motion and no-JS.** Every animation has a `prefers-reduced-motion` fallback that removes movement but may keep a short fade. Content is visible by default; never leave reveal elements at `opacity: 0` waiting for a script.
 - **Focus.** Every interactive element has an instant `:focus-visible` ring at 3:1 or better.
 - **States.** Design hover, pressed, focus, selected, disabled, loading, error, and empty. Empty states say what is empty and offer one clear next action.
+- **Layout stays still.** Lock button width during loading. Top-align tab and accordion content so switches do not jump, alongside tabular figures for live numbers.
+- **Undo first.** Execute reversible actions immediately and offer Undo. Reserve confirmation for genuinely irreversible actions, and state the exact consequence.
+- **IME Enter guard.** Ignore Enter while `isComposing` is true, so selecting a CJK or IME candidate never submits a form or message.
 
 ## 7. Copywriting and microcopy
 - **Swap test for headlines.** Say what the product does for whom in plain words, using nouns only this product has. "Software that works for you" fits anyone; "Invoices that chase themselves" fits one.
@@ -128,7 +136,7 @@ Before building, write a short direction from the product itself, never from wha
 - **Diagrams.** Accent on one or two focal elements only; identical boxes for every node erase hierarchy; no shadows on diagram elements; no dark mode with cyan or purple glow to look "technical"; vary summary card widths. Done when nothing more can be removed.
 
 ## 9. Pre-ship visual QA and anti-slop audit
-Render the page and look at screenshots at desktop (1280–1440) and mobile (375–390), plus the full page. Judge what people see, not only the code. Batch changes, then re-shoot.
+Render the page and look at screenshots at desktop (1280–1440) and mobile (375–390), plus the full page. Judge what people see, not only the code. Batch changes, then re-shoot. If you could not verify in a real browser or from screenshots, state plainly that visual and interactive checks were not browser-verified.
 
 - [ ] The direction is written, and the result follows it rather than a default look.
 - [ ] Template test passes: the headline and visual would not fit a competitor.
@@ -142,6 +150,8 @@ Render the page and look at screenshots at desktop (1280–1440) and mobile (375
 - [ ] No emoji icons; one icon set; the hero visual shows something real.
 - [ ] Motion: no `transition: all`, no layout-property animation, no loops or pulsing, reduced-motion fallback present, content visible without JS.
 - [ ] Focus rings visible and instant; all control states designed.
+- [ ] Touch targets at least 44px; text at least 12px; muted text uses contrast-checked tokens, not lowered opacity.
+- [ ] Loading buttons keep their width; Enter during IME composition does not submit; reversible actions offer Undo instead of a confirm.
 - [ ] Copy has no hype, exclamation marks, or greeting headlines; buttons name their action.
 - [ ] No invented metrics, testimonials, logos, or fake success states; samples labelled.
 - [ ] Charts: one main chart, one accent, muted grid; stat cards are numbers.
@@ -161,3 +171,4 @@ Report findings as tell, where it lives, and the concrete fix. Say plainly when 
 - [jakubkrehel/skills](https://github.com/jakubkrehel/skills)
 - [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+- [realchendahuang/tonenote](https://github.com/realchendahuang/tonenote) (MIT, Tone UI)
