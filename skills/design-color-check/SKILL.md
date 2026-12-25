@@ -9,6 +9,7 @@ description: >-
 
 Distilled from Isaac (@isaacdsign), "Color for Designers" (X Article, Dec 8, 2026): https://x.com/isaacdsign/status/2130374365435060500
 Reference palette system from Volkan (@volkanakielle), "a clean product starts with a clean palette" (X, Nov 29, 2026): https://x.com/volkanakielle/status/2127090722142892328
+Nature-inspired UI palettes from Tamina (@tamina_queen_s), "12 nature-inspired UI colour palettes for 2027" (X, Dec 24, 2026): https://x.com/tamina_queen_s/status/2136087580886376887
 
 Use it two ways: to build a palette for a new design (starting from the rules below or adapting the reference palette system), or to review an existing one. When reviewing, go through the checklist at the end and report each problem with a concrete fix.
 
@@ -66,6 +67,37 @@ A ready-to-use 10-ramp UI token system with warm tinted neutrals (Paper, Stone, 
    - `50` #EBFDE8 · `100` #DEF2DB · `200` #CADFC6 · `300` #AEC5AB · `400` #90AA8D · `500` #6E8A6A* · `600` #5B7457 · `700` #445941 · `800` #2E402C · `900` #1A2818
 10. **Crimson** (`DANGER` · `--crimson-600` · `#C23B3B` · OKLCH `55.1% 0.172 25` · light text 5.3 AA, dark 3.5 AA large): Errors, destructive actions, and danger alerts (featured `600` takes white text at AA).
    - `50` #FEF4F3 · `100` #FFE4E1 · `200` #FFC8C3 · `300` #FFA099 · `400` #F17771 · `500` #D95450 · `600` #C23B3B* · `700` #912727 · `800` #6D1216 · `900` #4A0107
+
+## 7. Nature-inspired UI palettes (Tamina, 2027)
+Twelve ready-to-use UI token sets, six light and six dark. Each palette lists background, surface, accent, and text, with AAA contrast for text on background and text on surface. Pick the palette whose use case matches the product, then keep the four tokens as `--bg`, `--surface`, `--accent`, and `--text`.
+
+### Light UI palettes
+1. **Glacier Slate** (`glacier-slate` · Docs and analytics dashboards · text/bg 13.7:1, text/surface 12.2:1 AAA)
+   - `--bg` `#F2F6F9` · `--surface` `#E1EAF0` · `--accent` `#1F6F8B` · `--text` `#142A36`
+2. **Monsoon Moss** (`monsoon-moss` · Calm productivity and notes apps · text/bg 13.6:1, text/surface 12.2:1 AAA)
+   - `--bg` `#F3F6EE` · `--surface` `#E4EBDA` · `--accent` `#386C2E` · `--text` `#1C2B1A`
+3. **Sahara Dune** (`sahara-dune` · Warm editorial and blog layouts · text/bg 14.4:1, text/surface 12.6:1 AAA)
+   - `--bg` `#FBF5EC` · `--surface` `#F2E6D3` · `--accent` `#A34A18` · `--text` `#2E2118`
+4. **Birch Paper** (`birch-paper` · Reading apps and long-form content · text/bg 15.2:1, text/surface 13.4:1 AAA)
+   - `--bg` `#FAF8F2` · `--surface` `#EFEADC` · `--accent` `#7A5D0F` · `--text` `#23211B`
+5. **Lavender Meadow** (`lavender-meadow` · Wellness and onboarding flows · text/bg 15.0:1, text/surface 13.2:1 AAA)
+   - `--bg` `#F8F6FC` · `--surface` `#ECE7F6` · `--accent` `#6D4FC2` · `--text` `#241E33`
+6. **Coral Lagoon** (`coral-lagoon` · E-commerce and social feeds · text/bg 15.0:1, text/surface 13.2:1 AAA)
+   - `--bg` `#FDF6F3` · `--surface` `#F6E6E0` · `--accent` `#B23A34` · `--text` `#2F1D1B`
+
+### Dark UI palettes
+7. **Midnight Pine** (`midnight-pine` · Developer tools and terminals · text/bg 15.3:1, text/surface 13.5:1 AAA)
+   - `--bg` `#0E1714` · `--surface` `#172420` · `--accent` `#5FC79A` · `--text` `#E3EEE8`
+8. **Volcanic Basalt** (`volcanic-basalt` · Monitoring and observability UIs · text/bg 14.9:1, text/surface 13.1:1 AAA)
+   - `--bg` `#15171A` · `--surface` `#1F2328` · `--accent` `#F0915A` · `--text` `#E8EAED`
+9. **Deep Tide** (`deep-tide` · Fintech and data-heavy tables · text/bg 15.3:1, text/surface 13.3:1 AAA)
+   - `--bg` `#0B1622` · `--surface` `#132434` · `--accent` `#4FB3D9` · `--text` `#E2EDF4`
+10. **Aurora Night** (`aurora-night` · AI chat and creative tools · text/bg 15.7:1, text/surface 14.1:1 AAA)
+    - `--bg` `#0D1020` · `--surface` `#171B31` · `--accent` `#A78BFA` · `--text` `#E8E9F5`
+11. **Fern Hollow** (`fern-hollow` · Gaming and media dashboards · text/bg 15.3:1, text/surface 13.5:1 AAA)
+    - `--bg` `#10160F` · `--surface` `#1A2317` · `--accent` `#A9D15E` · `--text` `#E6EDDF`
+12. **Alpine Dusk** (`alpine-dusk` · Landing pages and portfolios · text/bg 15.3:1, text/surface 13.5:1 AAA)
+    - `--bg` `#12151C` · `--surface` `#1C212C` · `--accent` `#E8B15C` · `--text` `#E9EBF0`
 
 ## Review checklist
 1. One brand color, plenty of neutrals?
