@@ -11,6 +11,7 @@ A collection of reusable agent skills. Each skill lives in its own folder under 
 | [design-vibe-coded-website](skills/design-vibe-coded-website/SKILL.md) | Building or reviewing a product landing page or official website with AI, in four stages: one reference, layout skeleton, imagery and restrained motion, human-sounding copy. Distilled from 🍙饭团儿 (@NiallxYoung), [如何用 AI 真正 Vibe Coding 出一个美观的官网？](https://x.com/NiallxYoung/status/2126904588364333381). |
 | [football-match-analysis](skills/football-match-analysis/SKILL.md) | In-depth analysis of a football match: fundamentals, cup-tie rotation, odds inversion checks, and risk control. For reference only. |
 | [anti-ai-slop-ui](skills/anti-ai-slop-ui/SKILL.md) | Audit and remove generic AI-generated look and feel from web UIs, landing pages, apps, and dashboards. |
+| [ui-ux-craft-vocabulary](skills/ui-ux-craft-vocabulary/SKILL.md) | Designing, prompting, implementing, or reviewing UI/UX craft and interaction quality with 130 bilingual terms across 13 categories. Distilled from @VaneAILab ([source](https://x.com/VaneAILab/status/2130259942645100819)). |
 
 ## Adding a skill
 
