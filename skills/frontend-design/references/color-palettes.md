@@ -1,18 +1,13 @@
----
-name: design-color-check
-description: >-
-  Use this when choosing, building, or reviewing a color palette for a UI,
-  website, dashboard, or brand design, including dark mode, contrast, and small
-  color details.
----
-# design-color-check
+# Color palettes and color review
+
+Part of the `frontend-design` skill. Load this for choosing, building, or reviewing a color palette, including dark mode, contrast, and small color details.
 
 Distilled from Isaac (@isaacdsign), "Color for Designers" (X Article, Dec 8, 2026): https://x.com/isaacdsign/status/2130374365435060500
 Reference palette system from Volkan (@volkanakielle), "a clean product starts with a clean palette" (X, Nov 29, 2026): https://x.com/volkanakielle/status/2127090722142892328
 Nature-inspired UI palettes from Tamina (@tamina_queen_s), "12 nature-inspired UI colour palettes for 2027" (X, Dec 24, 2026): https://x.com/tamina_queen_s/status/2136087580886376887
 Nature mood palettes from Zahra (@zahragr8r), GR8R Color Lab — 2027 (X, Dec 25, 2026): https://x.com/zahragr8r/status/2136317118086029462
 
-Use it two ways: to build a palette for a new design (starting from the rules below or adapting the reference palette system), or to review an existing one. When reviewing, go through the checklist at the end and report each problem with a concrete fix.
+Use it two ways: to build a palette for a new design (starting from the rules below or adapting the reference palette systems), or to review an existing one. When reviewing, go through the checklist at the end and report each problem with a concrete fix.
 
 ## 1. Basics: two habits
 - **Mute most colors.** Bright colors look great as a small swatch but get tiring across a whole screen. Keep most of the palette muted and save vivid color for what needs attention, like the main button.
@@ -67,10 +62,10 @@ A ready-to-use 10-ramp UI token system with warm tinted neutrals (Paper, Stone, 
 9. **Sage** (`SUCCESS` · `--sage-500` · `#6E8A6A` · OKLCH `60.3% 0.057 142` · dark text 4.8 AA, light 3.8 AA large): Muted, earthy green for success and confirmation states.
    - `50` #EBFDE8 · `100` #DEF2DB · `200` #CADFC6 · `300` #AEC5AB · `400` #90AA8D · `500` #6E8A6A* · `600` #5B7457 · `700` #445941 · `800` #2E402C · `900` #1A2818
 10. **Crimson** (`DANGER` · `--crimson-600` · `#C23B3B` · OKLCH `55.1% 0.172 25` · light text 5.3 AA, dark 3.5 AA large): Errors, destructive actions, and danger alerts (featured `600` takes white text at AA).
-   - `50` #FEF4F3 · `100` #FFE4E1 · `200` #FFC8C3 · `300` #FFA099 · `400` #F17771 · `500` #D95450 · `600` #C23B3B* · `700` #912727 · `800` #6D1216 · `900` #4A0107
+    - `50` #FEF4F3 · `100` #FFE4E1 · `200` #FFC8C3 · `300` #FFA099 · `400` #F17771 · `500` #D95450 · `600` #C23B3B* · `700` #912727 · `800` #6D1216 · `900` #4A0107
 
 ## 7. Nature-inspired UI palettes (Tamina, 2027)
-Twelve ready-to-use UI token sets, six light and six dark. Each palette lists background, surface, accent, and text, with AAA contrast for text on background and text on surface. Pick the palette whose use case matches the product, then keep the four tokens as `--bg`, `--surface`, `--accent`, and `--text`.
+Twelve ready-to-use 4-role (`--bg`, `--surface`, `--accent`, `--text`) nature-tinted UI palettes — 6 light and 6 dark — all verified WCAG AAA for foreground text on both `--bg` and `--surface`. Use as a fast starting point when choosing a product theme, then expand `--accent` into a scale for hover/active states.
 
 ### Light UI palettes
 1. **Glacier Slate** (`glacier-slate` · Docs and analytics dashboards · text/bg 13.7:1, text/surface 12.2:1 AAA)
