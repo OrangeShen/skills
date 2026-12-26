@@ -10,6 +10,7 @@ description: >-
 Distilled from Isaac (@isaacdsign), "Color for Designers" (X Article, Dec 8, 2026): https://x.com/isaacdsign/status/2130374365435060500
 Reference palette system from Volkan (@volkanakielle), "a clean product starts with a clean palette" (X, Nov 29, 2026): https://x.com/volkanakielle/status/2127090722142892328
 Nature-inspired UI palettes from Tamina (@tamina_queen_s), "12 nature-inspired UI colour palettes for 2027" (X, Dec 24, 2026): https://x.com/tamina_queen_s/status/2136087580886376887
+Nature mood palettes from Zahra (@zahragr8r), GR8R Color Lab — 2027 (X, Dec 25, 2026): https://x.com/zahragr8r/status/2136317118086029462
 
 Use it two ways: to build a palette for a new design (starting from the rules below or adapting the reference palette system), or to review an existing one. When reviewing, go through the checklist at the end and report each problem with a concrete fix.
 
@@ -98,6 +99,30 @@ Twelve ready-to-use UI token sets, six light and six dark. Each palette lists ba
     - `--bg` `#10160F` · `--surface` `#1A2317` · `--accent` `#A9D15E` · `--text` `#E6EDDF`
 12. **Alpine Dusk** (`alpine-dusk` · Landing pages and portfolios · text/bg 15.3:1, text/surface 13.5:1 AAA)
     - `--bg` `#12151C` · `--surface` `#1C212C` · `--accent` `#E8B15C` · `--text` `#E9EBF0`
+
+## 8. Nature mood palettes (Zahra / GR8R Color Lab, 2027)
+Ten 5-color palettes extracted from nature photographs, from Zahra (@zahragr8r), "GR8R COLOR LAB — 2027". Each swatch is listed in the printed order (generally light to dark) with its share of the source image. These are editorial mood palettes, not pre-assigned UI tokens (`--bg`, `--surface`, `--accent`, `--text`) and not contrast-paired like Section 7. Use them for mood, illustration, charts, and brand exploration. Before using any pair for text, check contrast (body text at least 4.5:1). A practical start is the lightest swatch as a background candidate and the darkest as a text candidate, with the middle swatches as accents or surfaces — except Moon Mist, whose colors are all mid-tone and never reach 4.5:1 against each other. Printed shares can sum to 99–101% because of rounding.
+
+1. **Crimson Hour** (`crimson-hour` · Sunset, open sea, dusk · lightest/darkest `#F36941`/`#1B0B0E` 6.3:1 AA)
+   - `#F36941` 11% · `#C56E7B` 28% · `#95373A` 24% · `#582127` 19% · `#1B0B0E` 18%
+2. **Still Water** (`still-water` · Sail, calm bay, morning · lightest/darkest `#B4CADF`/`#05141D` 11.1:1 AAA)
+   - `#B4CADF` 36% · `#739FD6` 16% · `#496E91` 9% · `#1D3C54` 13% · `#05141D` 25%
+3. **Turbine Dusk** (`turbine-dusk` · Offshore wind, sunset · lightest/darkest `#DFC072`/`#3E2D2D` 7.4:1 AAA)
+   - `#DFC072` 2% · `#B87C47` 18% · `#8C5E48` 36% · `#604846` 23% · `#3E2D2D` 22%
+4. **Cobalt Cumulus** (`cobalt-cumulus` · Sky, summer, midday · lightest/darkest `#D9D7D1`/`#123D88` 7.1:1 AAA)
+   - `#D9D7D1` 15% · `#B6BCBA` 17% · `#8699AA` 12% · `#607D9A` 4% · `#123D88` 52%
+5. **Coral Swell** (`coral-swell` · Wave, sunrise, pastel · lightest/darkest `#F2C4D4`/`#003E3D` 7.8:1 AAA)
+   - `#F2C4D4` 19% · `#ADA5D2` 46% · `#70869D` 11% · `#2B6A7C` 13% · `#003E3D` 11%
+6. **Honey Haze** (`honey-haze` · Meadow, golden hour · lightest/darkest `#EBE6D7`/`#2A190E` 13.5:1 AAA)
+   - `#EBE6D7` 40% · `#E1BC7C` 10% · `#B57F27` 9% · `#75490D` 10% · `#2A190E` 31%
+7. **Moon Mist** (`moon-mist` · Day moon, soft cloud · lightest/darkest `#A2AFBC`/`#427284` 2.4:1, fails text contrast)
+   - `#A2AFBC` 17% · `#83A1B4` 50% · `#648A9A` 14% · `#527D8E` 10% · `#427284` 9%
+8. **Forest Flare** (`forest-flare` · Woodland, sunburst · lightest/darkest `#BEB493`/`#171A0B` 8.5:1 AAA)
+   - `#BEB493` 2% · `#696E5E` 4% · `#8D5E12` 4% · `#453C1A` 13% · `#171A0B` 76%
+9. **Alpine Violet** (`alpine-violet` · Mountains, fog, dawn · lightest/darkest `#EFC2FB`/`#131320` 12.1:1 AAA)
+   - `#EFC2FB` 14% · `#C1A4ED` 19% · `#907BCC` 48% · `#4A4070` 8% · `#131320` 11%
+10. **Star Lake** (`star-lake` · Night, still water, stars · lightest/darkest `#D4D5D6`/`#171A1C` 11.9:1 AAA)
+    - `#D4D5D6` 7% · `#9DA0A5` 10% · `#626C75` 13% · `#3C454B` 19% · `#171A1C` 51%
 
 ## Review checklist
 1. One brand color, plenty of neutrals?
