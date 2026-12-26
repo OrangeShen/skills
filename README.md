@@ -12,6 +12,7 @@ A collection of reusable agent skills. Each skill lives in its own folder under 
 | [football-match-analysis](skills/football-match-analysis/SKILL.md) | In-depth analysis of a football match: fundamentals, cup-tie rotation, odds inversion checks, and risk control. For reference only. |
 | [anti-ai-slop-ui](skills/anti-ai-slop-ui/SKILL.md) | Audit and remove generic AI-generated look and feel from web UIs, landing pages, apps, and dashboards. |
 | [ui-ux-craft-vocabulary](skills/ui-ux-craft-vocabulary/SKILL.md) | Designing, prompting, implementing, or reviewing UI/UX craft and interaction quality with 130 bilingual terms across 13 categories. Distilled from @VaneAILab ([source](https://x.com/VaneAILab/status/2130259942645100819)). |
+| [ui-typography-layout](skills/ui-typography-layout/SKILL.md) | UI typography, visual hierarchy, type scales, font loading, and 6 official big-tech layout/spacing systems. |
 
 ## Adding a skill
 
