@@ -1,8 +1,6 @@
----
-name: ui-typography-layout
-description: Use when designing, building, or reviewing UI typography, visual hierarchy, type scales, font loading, or layout grids and spacing systems (merging Cuvii's typography principles with 6 official big-tech layout/spacing standards).
----
-# ui-typography-layout
+# Typography, layout grids, and spacing systems
+
+Part of the `frontend-design` skill. Load this for typography, visual hierarchy, type scales, font loading, or layout grids and spacing systems (Cuvii's typography principles with 6 official big-tech layout/spacing standards).
 
 Typography principles from Cuvii, "Typography / Notes by Cuvii": https://cuvii.dev/notes/typography/
 Layout and spacing systems from Jack (@Jackmudr), "6 official big-tech design guidelines" (X, Dec 25, 2026): https://x.com/Jackmudr/status/2136139188940710142
