@@ -1,6 +1,8 @@
 # Craft vocabulary and interaction principles
 
-Part of the `frontend-design` skill. Load this when designing, prompting, implementing, or reviewing UI/UX craft, interaction quality, and software behavior: a catalog of 130 bilingual UI/UX terms across 13 categories, plus 12 named craft principles. Use them to turn vague polish goals ("make it feel smoother", "make it look cleaner") into precise design and engineering specs.
+Part of the `frontend-design` skill. Load this when designing, prompting, implementing, or reviewing UI/UX craft, interaction quality, and software behavior: a catalog of 130 bilingual UI/UX terms across 13 categories, 12 named craft principles, and 50 concrete UI pattern words with copy-paste prompts. Use them to turn vague polish goals ("make it feel smoother", "make it look cleaner") into precise design and engineering specs.
+
+Sources: Part A — @VaneAILab (不叫韦恩), [UI/UX craft vocabulary](https://x.com/VaneAILab/status/2130259942645100819). Part B — Vineer (@vineerpasam), [12 words that change how you build software](https://x.com/vineerpasam/status/2128435023389081741). Part C — Isaac (@isaacdsign), [50 design words that make AI build what you actually want](https://x.com/isaacdsign/status/2136887219574939948).
 
 ---
 
@@ -258,3 +260,174 @@ Use it two ways: while designing or building a product, UI, or backend feature, 
 
 ## Output when reviewing
 List each issue found with the word it breaks, why it hurts the user or system, and a concrete fix. End with the top one or two changes that would make the biggest difference.
+
+---
+
+## Part C. 50 Concrete UI Pattern Words and Copy-Paste Prompts
+
+Source: Isaac (@isaacdsign), [50 design words that make AI build what you actually want](https://x.com/isaacdsign/status/2136887219574939948).
+
+Fifty concrete UI pattern words. Each has a short definition and a prompt you can copy and adapt. They work in Claude, Grok Build, v0, Lovable, and similar tools, and they work when briefing a human designer. Vague requests such as "make it more modern" or "make it pop" leave the model guessing; the named pattern does not.
+
+- Vague: "Make the features section look more modern."
+- Specific: "Turn the features section into a bento grid with one large card and three smaller ones. Use hairline borders instead of shadows, and stagger the cards as they appear."
+
+Where a word already appears in Part A or Part B, the entry keeps Isaac's prompt and points back instead of repeating the definition.
+
+### C1. Layout
+
+Words for how things are arranged on a page.
+
+- **Bento grid** — A grid of cards in different sizes, usually with one or two larger cards standing out. Good for showing several features at once without making them all look the same.
+  Prompt: “Show the features as a bento grid, with one large card for the main feature and three smaller ones around it.”
+- **Masonry** — Columns of equal width where each card keeps its own height, like Pinterest. Works well for photo galleries and content of uneven length.
+  Prompt: “Lay out the gallery as a masonry grid with 3 columns and 16px gaps. Don’t crop the images.”
+- **Full-bleed** — An element that stretches to both edges of the screen, with no side margins. Often used for large images, backgrounds, and video.
+  Prompt: “Make the hero image full-bleed, but keep the text aligned with the rest of the page.”
+- **Container** — An invisible box that stops content from stretching too wide on large screens. It usually has a max width and is centered. (Distinct from Part A's container queries, which adapt a component to its parent.)
+  Prompt: “Put the page content in a centered container with a max width of 1200px, and 16px side padding on mobile.”
+- **Split layout** — A section divided into two halves, usually text on one side and an image on the other. Common for heroes and sign-up pages.
+  Prompt: “Use a split layout for the sign-up page, with the form on the left and a full-height image on the right.”
+- **Zigzag layout** — Rows of text and image that swap sides from one row to the next. A good way to walk through a few features without repeating the same row.
+  Prompt: “Show these three features in a zigzag layout. On mobile, always put the image above the text.”
+- **Sticky header** — A header that stays at the top while the page scrolls underneath. Sidebars, table headers, and buy buttons can be sticky too.
+  Prompt: “Make the header sticky. Once the page scrolls, give it a solid background and a thin line at the bottom.”
+- **Floating nav** — A navigation bar that sits slightly away from the screen edges, usually as a rounded pill, so it looks like it floats above the page instead of stretching across it.
+  Prompt: “Replace the header with a floating nav: a centered pill, 16px from the top, that stays visible while scrolling.”
+
+### C2. Components
+
+Small building blocks found in almost every interface.
+
+- **Breadcrumbs** — A short trail of links showing where the current page sits, such as Home / Projects / Settings. Useful when pages are nested.
+  Prompt: “Add breadcrumbs above the page title. Every level should be a link except the current page.”
+- **Stepper** — A visual indicator of progress through a multi-step flow such as checkout or onboarding. On iOS, "stepper" usually means a plus/minus control, so say **progress stepper** to be safe.
+  Prompt: “Split this form into three parts with a progress stepper at the top: Details, Shipping, Payment.”
+- **Tabs** — A row of labels that switch between sections in the same place.
+  Prompt: “Split the settings page into tabs: General, Team and Billing. Underline the active one.”
+- **Segmented control** — Looks a bit like tabs, but switches how the same content is shown, such as Day / Week / Month on a chart. The options sit together inside one rounded box, so keep them few and short.
+  Prompt: “Add a segmented control above the chart to switch between Day, Week and Month.”
+- **Command palette** — See Part A, Information architecture & navigation (命令面板). A search box that opens over the page, usually with Cmd/Ctrl + K, for jumping to pages, finding things, or running actions.
+  Prompt: “Add a command palette that opens with Cmd + K. Include pages, recent items and quick actions.”
+- **Combobox** — A dropdown you can type into. The list narrows as you type, which beats a plain dropdown for long lists.
+  Prompt: “Make the country field a combobox, so people can type to filter the list and pick with the arrow keys.”
+- **Chip** — A small rounded element you can tap, usually to filter or to remove a selection.
+  Prompt: “Add a row of filter chips above the list. Fill the selected ones and add a small x to remove them.”
+- **Badge** — A small label showing a status or a count, such as New or 3. It looks like a chip, but it only displays information and is not clickable.
+  Prompt: “Add a status badge to each invoice: Paid, Pending or Overdue.”
+- **Kebab menu** — Three vertical dots, usually beside a list item or card, that open extra actions such as Edit, Duplicate, or Delete. Three horizontal dots are called a **meatball menu**.
+  Prompt: “Move Edit, Duplicate and Delete into a kebab menu at the end of each row.”
+- **Split button** — A button in two parts: the main part runs the primary action, and the small arrow beside it opens related actions.
+  Prompt: “Make Publish a split button, with Schedule and Save as draft in the dropdown.”
+
+### C3. Overlays
+
+Things that appear on top of the page. Calling all of them "popups" tends to get a random one.
+
+- **Drawer** — A panel that slides in from the side. It shows more detail without leaving the current page.
+  Prompt: “When I click a row, open its details in a drawer from the right, 480px wide. Keep the table visible behind it.”
+- **Bottom sheet** — The mobile counterpart of a drawer: it slides up from the bottom and can usually be dismissed by swiping down.
+  Prompt: “On mobile, open the filters in a bottom sheet with a drag handle. Let people swipe down to close it.”
+- **Popover** — A small panel that opens next to the element that was clicked. It can hold buttons, inputs, or a short form.
+  Prompt: “Open the filters in a popover under the button. Close it when I click outside.”
+- **Tooltip** — A small label that appears on hover and explains an icon or button in a few words. Don't put essential information in one, because phones have no hover.
+  Prompt: “Add tooltips to the icon buttons in the toolbar. Show them on hover and on keyboard focus.”
+- **Toast** — A short message that appears near an edge of the screen and disappears on its own. Good for confirming that something worked. See also Part A, Error tolerance & feedback (打扰梯度 / interruption hierarchy), for where a toast sits among other kinds of feedback.
+  Prompt: “After saving, show a toast at the bottom right that says “Changes saved” with an Undo button.”
+- **Banner** — A full-width bar for something people need to know, such as a failed payment or a trial about to end. Unlike a toast, it stays until it is dealt with. See also Part A, Visual perception & attention (旗帜盲区 / banner blindness).
+  Prompt: “Show a banner at the top when the trial has 3 days left, with an Upgrade link and a close button.”
+
+### C4. Surfaces
+
+Words for how things look up close. These are often what people mean by "make it look premium".
+
+- **Scrim** — A semi-transparent dark layer between an image and the text on it, so the text stays readable. It is often a gradient that fades out. The dimmed background behind a modal is also a scrim.
+  Prompt: “Add a scrim to the bottom half of the hero image, from 60% black to transparent, so the white text is easy to read.”
+- **Backdrop blur** — Blurs whatever sits behind an element, giving a frosted-glass look. It is one of the main ingredients of glassmorphism.
+  Prompt: “Give the nav a backdrop blur with a white background at 70% opacity.”
+- **Mesh gradient** — A gradient of several colors blended into soft, uneven shapes. Unlike a normal gradient, it does not run in one straight direction.
+  Prompt: “Use a mesh gradient as the hero background in light blue, white and a little peach. Keep it subtle.”
+- **Grain** — A fine noise texture laid over a color, gradient, or photo. It adds texture and can hide the banding that smooth gradients sometimes show.
+  Prompt: “Add a subtle grain over the gradient, around 5% opacity.”
+- **Hairline** — A very thin line, usually 1px and only slightly darker than the background, that separates things quietly.
+  Prompt: “Remove the shadows from the cards and use 1px hairline borders instead, in black at 8% opacity.”
+- **Elevation** — How high an element appears to sit above the page. The higher it is, the larger and softer its shadow.
+  Prompt: “Use three levels of elevation: no shadow for cards, a small one for dropdowns and a large one for modals.”
+- **Dot grid** — Evenly spaced small dots, like dotted notebook paper. A simple way to give an empty background some texture.
+  Prompt: “Add a dot grid behind the hero, with 1px dots, 24px apart, in a very light grey.”
+- **Edge fade** — A gradient or mask that fades content out at the edges instead of cutting it off. Common on scrolling logo rows and horizontal carousels.
+  Prompt: “Add an edge fade to both sides of the logo row, so the logos fade out instead of getting cut off.”
+
+### C5. Text
+
+Words for the text around a headline, and for what happens when there is too much of it.
+
+- **Eyebrow** — A small line of text above a headline, usually a category or short label. AI tools tend to add one above every section, so the word is just as useful for removing them.
+  Prompt: “Remove the eyebrows above the section titles. Keep only the one in the hero.”
+- **Subhead** — The sentence or two under a headline that explains it.
+  Prompt: “Write a subhead for the hero. One sentence, under 20 words, saying what the product does and who it’s for.”
+- **Line clamp** — Cuts text off after a set number of lines and ends it with an ellipsis. It keeps cards the same height when titles vary in length.
+  Prompt: “Clamp the card titles to 2 lines and the descriptions to 3.”
+- **Balanced text** — Evens out the line lengths of a headline so the lines are roughly equal, which avoids a single word left alone on the last line. In CSS this is `text-wrap: balance`. See also Part A, Visual craft & typography (孤字抑制 / widow and orphan prevention).
+  Prompt: “Use balanced text wrapping on all headlines.”
+
+### C6. States
+
+What people see while something loads, when there is nothing to show, or when something goes wrong. AI often skips these unless you name them.
+
+- **Skeleton** — Grey placeholder shapes that match the layout of the content while it loads. They make the wait feel shorter and stop the page from jumping when the real content arrives. See Part B, Perceived Latency, which uses skeleton placeholders to make waits feel shorter.
+  Prompt: “Replace the loading spinner with a skeleton that matches the layout of the list.”
+- **Empty state** — What people see when there is nothing to show yet, such as a new account with no invoices. A good one explains what will appear here and offers a way to get started.
+  Prompt: “Design an empty state for the invoices page, with a short title, one sentence and a Create invoice button.”
+- **Focus ring** — The outline that shows which element is selected when moving with the keyboard. It is easy to forget, and some people cannot use the product without it. See Part A, Accessibility & inclusive design (键盘焦点可见 / `:focus-visible`).
+  Prompt: “Add a visible focus ring to every button, link and input: 2px, in the brand color, with a 2px gap.”
+- **Inline validation** — Checks a form as people fill it in and shows the message next to the field, instead of listing errors at the end. See also Part A, Error tolerance & feedback (早奖励晚惩罚 / reward early, punish late).
+  Prompt: “Add inline validation to the form. Check each field when I leave it and show the error right below it.”
+- **Progressive disclosure** — See Part A, Information architecture & navigation, and Part B. Show only what people need right now and keep the rest hidden until they ask for it. Useful when a screen or form starts to feel overwhelming.
+  Prompt: “Use progressive disclosure on this form. Show the required fields and hide the rest under “Advanced options”.”
+- **Optimistic UI** — See Part A, Responsiveness & motion, and Part B. The interface updates as soon as someone acts, without waiting for the server, and reverts if the request fails. Liking a post is the usual example.
+  Prompt: “Make the like button optimistic. Update the heart and the count right away, and undo it if the request fails.”
+
+### C7. Motion
+
+Motion is hard to describe without the right words. "Make it smooth" can mean almost anything.
+
+- **Ease-out** — Movement that starts fast and slows down toward the end. It feels quick and natural, which makes it a good default for things that appear on screen.
+  Prompt: “Open the dropdown in 200ms with an ease-out. No bounce.”
+- **Spring** — See Part A, Responsiveness & motion (弹簧动画 / spring physics animation). An animation that behaves like a real spring and may overshoot slightly before settling. Good for draggable elements, toggles, and interactive controls.
+  Prompt: “Use a spring animation for the toggle, with very little bounce.”
+  Resource: https://www.easing.dev/
+- **Scroll reveal** — Elements that appear as you scroll to them, usually with a fade and a small upward move.
+  Prompt: “Add a scroll reveal to each section. Fade in and move up 16px, only once. Turn it off for people who prefer reduced motion.”
+- **Stagger** — Items in a group that appear one after another, with a small delay between each, instead of all at once.
+  Prompt: “Stagger the cards when they appear, with 50ms between each one.”
+- **Marquee** — A row of content that moves sideways in a continuous loop. Often used for customer logos or testimonials on landing pages.
+  Prompt: “Turn the logo row into a slow marquee with an edge fade on both sides. Pause it on hover.”
+- **Parallax** — Layers that move at different speeds while scrolling, which creates a sense of depth. It is easy to overdo, so a little goes a long way.
+  Prompt: “Add a subtle parallax to the hero, with the background moving slower than the text.”
+- **Crossfade** — One element fades out while another fades in, in the same spot.
+  Prompt: “When I switch tabs, crossfade the content in 150ms instead of sliding it.”
+- **Shared element transition** — See Part A, Responsiveness & motion (共享元素转场). An element moves from one screen to another while staying recognizably the same, such as a thumbnail that grows into the header image of the page it opens.
+  Prompt: “When I open a project, use a shared element transition so the thumbnail grows into the header image.”
+
+### Putting them together
+
+These words are most useful in combination. Isaac's order is layout, components, appearance, states, and motion, which maps onto the categories as:
+
+**Layout → Components → Surfaces (appearance) → States → Motion**
+
+Example, a pricing page:
+
+“Build a pricing page in a centered container, 1200px max. Add a segmented control to switch between monthly and yearly. Use three cards with hairline borders and a badge on the recommended one. No eyebrows. Show a skeleton while the prices load, and crossfade them when the period changes.”
+
+If you don't know the word for something, take a screenshot and ask "What is this pattern called?", then use that word in the next prompt.
+
+### Cheatsheet
+
+- Layout: bento grid, masonry, full-bleed, container, split layout, zigzag layout, sticky header, floating nav
+- Components: breadcrumbs, stepper, tabs, segmented control, command palette, combobox, chip, badge, kebab menu, split button
+- Overlays: drawer, bottom sheet, popover, tooltip, toast, banner
+- Surfaces: scrim, backdrop blur, mesh gradient, grain, hairline, elevation, dot grid, edge fade
+- Text: eyebrow, subhead, line clamp, balanced text
+- States: skeleton, empty state, focus ring, inline validation, progressive disclosure, optimistic UI
+- Motion: ease-out, spring, scroll reveal, stagger, marquee, parallax, crossfade, shared element transition
