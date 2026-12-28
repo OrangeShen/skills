@@ -19,6 +19,7 @@ Use it two ways: to build a new page, site, app, or design system, or to review 
 | Building a product landing page or official website with AI; imagery, motion, and copy for a marketing site | `references/anti-slop-and-landing.md` — Part B four-stage workflow (start → skeleton → visual tension → copy), plus notes on where Parts A and B differ |
 | Interaction feel, responsiveness, state continuity, reliability, cognition, navigation, perception, ergonomics, accessibility, AI surfaces, error tolerance, design-system ethics | `references/craft-and-interaction.md` — Part A 130 bilingual UI/UX terms in 13 categories |
 | Naming vague polish goals ("smoother", "cleaner", "more intuitive") precisely; checking interaction and system behavior | `references/craft-and-interaction.md` — Part B 12 software craft principles with a 12-item checklist |
+| Naming a concrete UI pattern (layout, component, overlay, surface, text, state, or motion) and writing a precise UI prompt | `references/craft-and-interaction.md` — Part C, Isaac's 50 UI pattern words with copy-paste prompts, plus the 5-step prompt order Layout → Components → Surfaces → States → Motion |
 
 Load more than one when the task spans them. For a full new page or a full review, read all four.
 
@@ -114,6 +115,9 @@ Feel & interaction precision (16) · Responsiveness & motion (14) · State & con
 
 **Twelve craft principles** (`references/craft-and-interaction.md`, Part B)
 Coyote Time · Hitstop · Impact Frame · Perceived Latency · Optimistic UI · Graceful Degradation · Progressive Disclosure · Information Scent · Liveness · Deadlock Freedom · Linearizability · Vacuously True.
+
+**50 UI pattern words** (`references/craft-and-interaction.md`, Part C)
+Layout · Components · Overlays · Surfaces · Text · States · Motion. Prompt composition order: Layout → Components → Surfaces → States → Motion.
 
 ## 6. Precedence when sources differ
 
