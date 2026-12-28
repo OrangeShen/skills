@@ -258,3 +258,18 @@ Both parts are kept in full above. Where they differ, apply them by context:
 - **"Make it more premium."** Part B notes that vague feedback like "make it more premium" can still work as an iteration prompt; Part A rules out "premium" as a character word in the written direction. Keep the written direction concrete; vague feedback during iteration is fine.
 - **Hero layout.** Part B names the centered big image with a primary button as a common, proven hero; Part A prefers an asymmetric split or full-bleed scene and allows centered stacking only for a short hero with no visual. Choose by whether the hero has a visual and by the reference.
 - **Block libraries.** Part B recommends modular block libraries (21st, ShadcnBlocks, MagicUI) and component libraries (BeUI, Watermelon, CossUI, Mantine) for a minimum visual level; Part A warns that a bento grid is not a fix for slop. Borrowed blocks are fine when tied to the project's variables and arranged so the page does not read as a template.
+
+---
+
+## Part C. Dashboard Unslopping Pattern (6-Step Redesign Pass)
+
+Distilled from Yasir (@yasirahmadnoori), "Unslopping a vibecoded dashboard" (https://x.com/yasirahmadnoori/status/2137165745285153208), shared by @sundyme (https://x.com/sundyme/status/2137266295947317473).
+
+When auditing or refactoring a flat, border-heavy, AI-generated dashboard, apply these six concrete moves in order:
+
+1. **Audit spacing and alignment before restyling.** Measure and normalize gaps (8px / 16px / 24px rhythm) and align sidebar, top bar, and card edges on a consistent grid before touching colors or shadows.
+2. **Replace hard structural borders with surface hierarchy.** Remove rigid vertical sidebar dividers, horizontal top-bar rules, and harsh grey card outlines. Shift the page canvas to a subtle warm light-grey (or low-contrast base) and lift active nav items, the top bar, and main cards as crisp white surfaces with soft drop shadows.
+3. **Give the sidebar clear scan anchors.** Upgrade weak "bold text + thin left border" active states to a distinct floating white pill container. Add right-aligned count badges to list/status items where helpful, and pair account/category rows with soft tinted rounded-square icon containers to create visual rhythm.
+4. **Contain top navigation in a clean pill breadcrumb.** Replace floating plain-text page titles with a compact breadcrumb pill (e.g., `Finance > Overview` with small icons) so hierarchy and location read at a glance.
+5. **Declutter primary KPI cards and add visual signal.** Strip clustered secondary sub-figures from the bottom of the hero metric card. Move delta indicators (e.g., `+8.2%`) into a compact top-right bordered badge, keep the main figure dominant, and use the freed space for a minimalist sparkline or two-tone mini bar chart.
+6. **Anchor lower section headers and tighten tabs.** Anchor a clear section heading on the left (e.g., `My Finances`) and pull sprawling text tabs into compact button-style tabs aligned to the right, keeping row badges high-signal and scannable.
