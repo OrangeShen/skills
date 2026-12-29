@@ -411,3 +411,34 @@ List each problem found, the rule it breaks, and a specific fix (which token or 
 - Jen Simmons, *Better typography with text-wrap pretty*, WebKit.
 - Good Rag (left-aligned rag) and Justif (justified text).
 - Official layout docs: Apple HIG, Material Design 3, Fluent 2, IBM Carbon, Atlassian, Ant Design (links at the top).
+
+---
+
+## CJK, Micro-Typography & Rendering Increments
+
+Distilled incremental rules from @VaneAILab's 90 typography & grid terms (https://x.com/VaneAILab/status/2137849650187239562), deduplicated against the Cuvii notes and 6 design-system layout standards above:
+
+### 1. CJK & Glyph Micro-Spacing
+- **CJK golden measure (中文黄金行长):** Keep Chinese body copy at **25–38 characters per line** (complementing the 45–75ch Latin measure) for effortless scanning.
+- **CJK–Latin spacing (中西混排留白):** Preserve a subtle ~1/4-em optical gap between Chinese characters and Latin letters/digits (`text-autospace: normal` where supported, or clean spacing tokens).
+- **Full-width punctuation compression (标点挤压):** Compress adjacent full-width CJK punctuation (`font-variant-east-asian` / optical kerning) to eliminate hollow gaps at clause boundaries.
+- **Cap-height icon alignment (大写字高对齐):** Align inline icons to uppercase **cap height** rather than the full line box so icons and titles sit visually level.
+- **Ligatures & stroke contrast (连字与笔画对比度):** Enable standard ligatures (`fi`, `fl`) in display/editorial headings to prevent colliding strokes; use higher horizontal/vertical stroke contrast intentionally when aiming for editorial luxury.
+
+### 2. Numeric & Table Micro-Typography
+- **Micro-scaled currency symbols (货币符号缩微):** Slightly reduce and optically raise `$` / `¥` relative to the figure so the price itself dominates.
+- **Oldstyle figures in prose (旧式数字):** Use oldstyle numerals (`font-variant-numeric: oldstyle-nums`) in long-form editorial prose so numbers blend into reading flow; keep `tabular-nums` for tables, KPIs, and live counters.
+- **Thousands grouping (千分位微距):** Group large numbers with commas or thin spaces for instant scannability.
+- **Multi-line clamping (多行行钳):** Clamp card summaries to a fixed line count (`-webkit-line-clamp: 2`) so sibling cards stay equal height without jagged rows.
+- **Overflow & zero-width wrapping (零宽换行控制):** Guard long URLs, hashes, and technical identifiers with `overflow-wrap: anywhere` or `<wbr>` so they never blow out grid tracks.
+
+### 3. Web-Font Rendering & Engineering
+- **Trimmed inline metrics (行内指标对齐):** Use `text-box-trim` / `text-box-edge` (where supported) to strip font leading slack so button and pill labels sit truly centered.
+- **Antialiased smoothing on macOS (抗锯齿平滑):** Apply `-webkit-font-smoothing: antialiased` on dark surfaces and thin-stroke UI text so macOS rendering stays crisp rather than overly heavy.
+- **Retina hairline alignment (高分屏像素对齐):** Render delicate structural hairlines at `0.5px` on high-DPI displays where crisp editorial dividers are desired.
+- **CJK font subsetting (字体子集化):** Subset custom CJK web fonts (or use unicode-range chunking) to cut payload size by ~90% instead of shipping multi-megabyte full font files.
+
+### 4. Hierarchy & Grid Discipline
+- **Strict size steps (字号断层):** Trim unnecessary intermediate font sizes—limit a page to **4–5 distinct size steps** so hierarchy reads immediately.
+- **Card information ceiling (卡片信息减法):** Cap each card at **at most 3 visual hierarchy levels**; strip secondary clutter before adding dividers.
+- **Baseline & Swiss grid rigor (基线网格与瑞士国际主义网格):** Lock cross-column text to a shared vertical baseline step and rely on strict alignment plus negative space rather than decorative chrome.
